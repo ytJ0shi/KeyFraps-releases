@@ -47,6 +47,10 @@ All versions are listed on the [Releases](https://github.com/ytJ0shi/KeyFraps-re
 > borderless windowed mode. If it still doesn't show up, switch your capture
 > software to screen/desktop capture.
 
+## Feedback
+
+Found a bug or have a wish? Fill in the [feedback form](https://forms.gle/7MhNZbYrzYPLuUXE8), no account needed.
+
 ## Check out Streak
 
 [**Streak**](https://github.com/ytJ0shi/Streak) is a lightweight, open-source game clipper for Windows 11
