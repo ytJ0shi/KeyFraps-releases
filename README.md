@@ -47,6 +47,16 @@ All versions are listed on the [Releases](https://github.com/ytJ0shi/KeyFraps-re
 > borderless windowed mode. If it still doesn't show up, switch your capture
 > software to screen/desktop capture.
 
+## Feedback
+
+Found a bug or have a wish? Fill in the [feedback form](https://forms.gle/7MhNZbYrzYPLuUXE8), no account needed.
+
+## Check out Streak
+
+[**Streak**](https://github.com/ytJ0shi/Streak) is a lightweight, open-source game clipper for Windows 11
+with a replay buffer, separate audio tracks and automatic clips. Turn on Streak mode in KeyFraps
+(1.5.0 or newer) and you can show, hide, move or resize the overlay in Streak's editor after the clip was made.
+
 ---
 
 <sub>This repository only hosts installer and update packages. The source code lives in a private repository.</sub>
