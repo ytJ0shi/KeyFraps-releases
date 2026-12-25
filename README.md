@@ -9,9 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ytJ0shi/KeyFraps-releases/releases/latest"><img src="https://img.shields.io/github/v/release/ytJ0shi/KeyFraps-releases?label=latest" alt="Latest release"></a>
-  <a href="https://github.com/ytJ0shi/KeyFraps-releases/releases"><img src="https://img.shields.io/github/downloads/ytJ0shi/KeyFraps-releases/total" alt="Downloads"></a>
+  <a href="https://github.com/ytJ0shi/KeyFraps/releases/latest"><img src="https://img.shields.io/github/v/release/ytJ0shi/KeyFraps?label=latest" alt="Latest release"></a>
+  <a href="https://github.com/ytJ0shi/KeyFraps/releases"><img src="https://img.shields.io/github/downloads/ytJ0shi/KeyFraps/total" alt="Downloads"></a>
 </p>
+
+> [!IMPORTANT]
+> **KeyFraps is open source now and has moved to [ytJ0shi/KeyFraps](https://github.com/ytJ0shi/KeyFraps).**
+> Get new versions, the source code and support there. Version 1.5.1 is the last release in this repository;
+> older installations update to it and then switch to the new repository automatically.
 
 ---
 
@@ -38,10 +43,10 @@ input automation, and never touches the game process.
 
 | | |
 |---|---|
-| **Installer** (recommended, auto-updates) | [KeyFraps-win-Setup.exe](https://github.com/ytJ0shi/KeyFraps-releases/releases/latest/download/KeyFraps-win-Setup.exe) |
-| **Portable** | [KeyFraps-win-Portable.zip](https://github.com/ytJ0shi/KeyFraps-releases/releases/latest/download/KeyFraps-win-Portable.zip) |
+| **Installer** (recommended, auto-updates) | [KeyFraps-win-Setup.exe](https://github.com/ytJ0shi/KeyFraps/releases/latest/download/KeyFraps-win-Setup.exe) |
+| **Portable** | [KeyFraps-win-Portable.zip](https://github.com/ytJ0shi/KeyFraps/releases/latest/download/KeyFraps-win-Portable.zip) |
 
-All versions are listed on the [Releases](https://github.com/ytJ0shi/KeyFraps-releases/releases) page.
+All versions are listed on the [Releases](https://github.com/ytJ0shi/KeyFraps/releases) page.
 
 > **Tip:** For the overlay to appear in clips, run your game in
 > borderless windowed mode. If it still doesn't show up, switch your capture
@@ -59,4 +64,4 @@ with a replay buffer, separate audio tracks and automatic clips. Turn on Streak 
 
 ---
 
-<sub>This repository only hosts installer and update packages. The source code lives in a private repository.</sub>
+<sub>This repository only hosts installer and update packages up to 1.5.1. The source code is in [ytJ0shi/KeyFraps](https://github.com/ytJ0shi/KeyFraps).</sub>
